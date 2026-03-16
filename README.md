@@ -13,7 +13,7 @@ In a competitive e-commerce landscape, fragmented data often leads to "blind spo
 ## 🛠️ Tech Stack & Implementation
 
 1. <b>Automation & Ingestion (Python) </b>
-Role: Developed an ETL (Extract, Transform, Load) script to automate the migration of 8 fragmented CSV files into a centralized database.
+Role: Developed an ETL (Extract, Transform, Load) script to  migrate the 8 fragmented CSV files into a centralized database.
 
 Implementation: Used Pandas for data handling and SQLAlchemy to create a robust connection engine, ensuring data integrity and correct schema mapping during the MySQL upload.
 
@@ -43,7 +43,7 @@ Interactive Features: Implemented Page Navigation, Slicers, and Conditional Form
 
 ## 📂 Repository Contents
 
-ETL_Pipeline.py: Python script for automated CSV-to-MySQL ingestion.
+ETL_Pipeline.py: Python script for CSV-to-MySQL ingestion.
 
 Database_Architecture.sql: SQL scripts for Master View creation and relational modeling.
 
